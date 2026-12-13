@@ -1,0 +1,12 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Run CraveGoApp",
+            "request": "launch",
+            "mainClass": "com.cravego.CraveGoApp",
+            "console": "integratedTerminal"
+        }
+    ]
+}
